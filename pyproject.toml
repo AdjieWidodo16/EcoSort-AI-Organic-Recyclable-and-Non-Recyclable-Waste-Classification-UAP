@@ -1,0 +1,15 @@
+[project]
+name = "ecosort-ai"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Adjie", email = "adjiewidodo66@gmail.com"},
+]
+dependencies = ["tensorflow==2.22.0", "keras==3.15.1", "streamlit>=1.69.0", "pillow>=13.0.0", "numpy>=2.5.5"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false

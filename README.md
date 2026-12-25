@@ -1,0 +1,1 @@
+# EcoSort-AI-Organic-Recyclable-and-Non-Recyclable-Waste-Classification-UAP

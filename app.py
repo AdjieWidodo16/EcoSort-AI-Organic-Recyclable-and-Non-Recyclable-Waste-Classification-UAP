@@ -5,7 +5,7 @@ import streamlit as st
 import tensorflow as tf
 from PIL import Image, ImageOps
 
-MODEL_PATH = Path(__file__).parent / "ecosort_mobilenetv2.keras"
+MODEL_PATH = Path(__file__).parent / "model" / "ecosort_mobilenetv2.keras"
 BATAS_YAKIN = 0.70
 
 # Urutan mengikuti folder training: N, O, R

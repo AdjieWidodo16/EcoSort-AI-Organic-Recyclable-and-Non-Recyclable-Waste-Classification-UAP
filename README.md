@@ -66,6 +66,8 @@ Validation loss MobileNetV2 lebih rendah. Akurasi test ResNet50 memang lebih tin
 - Unggah gambar atau ambil foto dengan kamera.
 - Persentase tiap kelas dan saran tempat sampah.
 - Peringatan "Kurang yakin" jika keyakinan di bawah 70%.
+- Tab performa model
+- Sidebar penjelasan kelas
 
 ## Instalasi dan Menjalankan Aplikasi
 
